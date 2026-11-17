@@ -3,3 +3,4 @@ description: sig-UnifiedBus is responsible for the evolution and maintenance of 
 website: https://www.openeuler.org/zh/sig/sig-UnifiedBus
 skill_repos:
 - url: https://atomgit.com/openeuler/umdk
+- url: https://atomgit.com/openeuler/ubturbo
