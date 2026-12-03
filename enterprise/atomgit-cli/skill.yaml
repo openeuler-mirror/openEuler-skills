@@ -1,0 +1,12 @@
+organization: atomgit-cli
+display_name: AtomGit CLI
+git_profile: https://atomgit.com/atomgit-cli
+website: null
+description: AtomGit CLI（原GitCode CLI）社区基于openLiBing/Ascend等社区的AI工程实践，围绕Agent-Friendly CLI 与 Harness 工程套件，打造 AtomGit（原GitCode）托管项目的 AI Native 研发作业统一入口，贯通 Issue、PR、Actions、Release 等端到端交付链路，让人与智能体在可编排、可验证、可审计的工具链上协同交付。
+public_email: null
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/atomgit-cli/gitcode-dev-workflow
+- url: https://atomgit.com/atomgit-cli/skills
+skills: []

@@ -1,0 +1,32 @@
+organization: openJiuwen
+display_name: openJiuwen
+git_profile: https://atomgit.com/openJiuwen
+website: https://www.openjiuwen.com
+description: |-
+  openJiuwen社区聚焦AI Agent通用平台能力，致力于构建易用、灵活且稳定的开源智能体平台，推动商用级Agentic AI技术广泛应用与落地。
+  基于该开源项目，开发者可快速构建能处理各种复杂任务的Agent，实现多Agent协同交互，助力个人及企业高效地搭建AI Agent系统。
+public_email: contact@openjiuwen.com
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/openJiuwen/agent-core
+- url: https://atomgit.com/openJiuwen/agent-core-java
+- url: https://atomgit.com/openJiuwen/agent-core-rust
+- url: https://atomgit.com/openJiuwen/agent-gateway
+- url: https://atomgit.com/openJiuwen/agent-infer
+- url: https://atomgit.com/openJiuwen/agent-insight
+- url: https://atomgit.com/openJiuwen/agent-plugin
+- url: https://atomgit.com/openJiuwen/agent-protocol
+- url: https://atomgit.com/openJiuwen/agent-runtime-java
+- url: https://atomgit.com/openJiuwen/agent-solution
+- url: https://atomgit.com/openJiuwen/agent-store
+- url: https://atomgit.com/openJiuwen/agent-tools
+- url: https://atomgit.com/openJiuwen/co-rsi
+- url: https://atomgit.com/openJiuwen/DataSwarm
+- url: https://atomgit.com/openJiuwen/deepsearch
+- url: https://atomgit.com/openJiuwen/FAST-Evolve
+- url: https://atomgit.com/openJiuwen/jiuwenswarm
+- url: https://atomgit.com/openJiuwen/jiuwensymbiosis
+- url: https://atomgit.com/openJiuwen/relay
+- url: https://atomgit.com/openJiuwen/sciencediscovery
+skills: []

@@ -1,0 +1,21 @@
+organization: openFuyao
+display_name: openFuyao
+git_profile: https://atomgit.com/openFuyao
+website: https://www.openfuyao.cn/
+description: openFuyao社区聚焦“云原生+AI”，打造多样化算力互联的集群管理与调度能力，提供算力亲和组件及面向生产的社区发行版，实现集群算力的弹性调度和高效释放。
+public_email: contact@openfuyao.cn
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/openFuyao/CubeSandbox
+- url: https://atomgit.com/openFuyao/InferNex
+- url: https://atomgit.com/openFuyao/agent-sched-nex
+- url: https://atomgit.com/openFuyao/kata-containers
+- url: https://atomgit.com/openFuyao/log-parser
+- url: https://atomgit.com/openFuyao/mooncake
+- url: https://atomgit.com/openFuyao/openfuyao-powers
+- url: https://atomgit.com/openFuyao/openfuyao-sandbox
+- url: https://atomgit.com/openFuyao/opensandbox
+- url: https://atomgit.com/openFuyao/sig-agentic-ops
+- url: https://atomgit.com/openFuyao/vllm-ascend
+skills: []

@@ -1,0 +1,26 @@
+organization: openharmony
+display_name: OpenHarmony
+git_profile: https://atomgit.com/openharmony
+website: https://openharmony.io
+description: OpenHarmony是由开放原子开源基金会（OpenAtom Foundation）孵化及运营的开源项目，目标是面向全场景、全连接、全智能时代，搭建一个智能终端设备操作系统的框架和平台，促进万物互联产业的繁荣发展。
+public_email: contact@openharmony.io
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/openharmony/ability_ability_base
+- url: https://atomgit.com/openharmony/applications_app_samples
+- url: https://atomgit.com/openharmony/arkcompiler_runtime_core
+- url: https://atomgit.com/openharmony/arkui_advanced_ui_component
+- url: https://atomgit.com/openharmony/arkui_arkui_cangjie_wrapper
+- url: https://atomgit.com/openharmony/arkui_idlize
+- url: https://atomgit.com/openharmony/bundlemanager_bundle_framework
+- url: https://atomgit.com/openharmony/developtools_ace_ets2bundle
+- url: https://atomgit.com/openharmony/developtools_integration_verification
+- url: https://atomgit.com/openharmony/developtools_profiler
+- url: https://atomgit.com/openharmony/distributeddatamgr_data_share
+- url: https://atomgit.com/openharmony/graphic_graphic_2d
+- url: https://atomgit.com/openharmony/multimedia_player_framework
+- url: https://atomgit.com/openharmony/napi_generator
+- url: https://atomgit.com/openharmony/notification_distributed_notification_service
+- url: https://atomgit.com/openharmony/third_party_mindspore
+skills: []

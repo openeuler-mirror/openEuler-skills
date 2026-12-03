@@ -1,0 +1,13 @@
+organization: huaweicloud
+display_name: HUAWEI CLOUD
+git_profile: https://atomgit.com/huaweicloud
+website: null
+description: null
+public_email: null
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/huaweicloud/huaweicloud-devkit
+- url: https://atomgit.com/huaweicloud/huaweicloud-mcp
+- url: https://atomgit.com/huaweicloud/huaweicloud-skills
+skills: []

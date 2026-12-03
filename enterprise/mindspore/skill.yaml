@@ -1,0 +1,19 @@
+organization: mindspore
+display_name: MindSpore
+git_profile: https://atomgit.com/mindspore
+website: https://www.mindspore.cn/
+description: Open Source deep learning training/inference framework that could be used for mobile, edge and cloud scenarios
+public_email: null
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/mindspore/akg
+- url: https://atomgit.com/mindspore/docs
+- url: https://atomgit.com/mindspore/dvm
+- url: https://atomgit.com/mindspore/hyper-parallel
+- url: https://atomgit.com/mindspore/mindformers
+- url: https://atomgit.com/mindspore/mindquantum
+- url: https://atomgit.com/mindspore/mindscience
+- url: https://atomgit.com/mindspore/mindspore
+- url: https://atomgit.com/mindspore/mindspore-lite
+skills: []

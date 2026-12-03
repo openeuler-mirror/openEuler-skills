@@ -1,0 +1,12 @@
+organization: kunpengcompute
+display_name: Kunpeng
+git_profile: https://atomgit.com/kunpengcompute
+website: null
+description: 鲲鹏展翅，立根铸魂，深耕行业数字化
+public_email: null
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/kunpengcompute/backport_agent
+- url: https://atomgit.com/kunpengcompute/sglang
+skills: []
