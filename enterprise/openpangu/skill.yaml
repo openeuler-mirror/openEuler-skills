@@ -1,0 +1,11 @@
+organization: openpangu
+display_name: openPangu
+git_profile: https://atomgit.com/openpangu
+website: null
+description: 华为开源盘古和基于昇腾的模型训推实践技术，开启昇腾生态新篇章。
+public_email: null
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/openpangu/openPangu-developers
+skills: []

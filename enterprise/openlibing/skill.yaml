@@ -1,0 +1,14 @@
+organization: openlibing
+display_name: openLiBing
+git_profile: https://atomgit.com/openlibing
+website: null
+description: 为昇腾/鲲鹏生态社区提供基础设施工具链
+public_email: null
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/openlibing/agent-skills
+- url: https://atomgit.com/openlibing/docs
+- url: https://atomgit.com/openlibing/openlibing-pytest-executor
+- url: https://atomgit.com/openlibing/test-action
+skills: []

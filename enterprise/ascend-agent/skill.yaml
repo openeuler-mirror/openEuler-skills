@@ -1,0 +1,11 @@
+organization: ascend-agent
+display_name: Ascend Agent
+git_profile: https://atomgit.com/ascend-agent
+website: null
+description: 小巧灵 Ascend 智能体，深耕昇腾生态，汇聚全品类资源！
+public_email: null
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/ascend-agent/ontomind
+skills: []

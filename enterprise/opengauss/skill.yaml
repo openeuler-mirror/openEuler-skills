@@ -1,0 +1,16 @@
+organization: opengauss
+display_name: openGauss
+git_profile: https://atomgit.com/opengauss
+website: https://opengauss.org
+description: 一款高性能、高安全、高可靠的企业级开源关系型数据库。
+public_email: common@public.opengauss.org
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/opengauss/docs-website
+- url: https://atomgit.com/opengauss/oGMemory
+- url: https://atomgit.com/opengauss/oGRAC-common-tools
+- url: https://atomgit.com/opengauss/openGauss-MemoryWorkload
+- url: https://atomgit.com/opengauss/skills
+- url: https://atomgit.com/opengauss/website
+skills: []

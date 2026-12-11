@@ -1,0 +1,11 @@
+organization: Cangjie
+display_name: Cangjie
+git_profile: https://atomgit.com/Cangjie
+website: https://cangjie-lang.cn/
+description: 仓颉编程语言是一款面向全场景智能的新一代编程语言，主打智能化、全场景、高性能、强安全。
+public_email: cangjie@huawei.com
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/Cangjie/cangjie_spec
+skills: []

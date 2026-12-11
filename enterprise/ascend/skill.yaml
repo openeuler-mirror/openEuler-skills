@@ -7,5 +7,42 @@ public_email: null
 location: China
 author: []
 skill_repos:
-- url: https://atomgit.com/cann/cannbot-skills
+- url: https://atomgit.com/Ascend/agent-skills
+- url: https://atomgit.com/Ascend/AgentSDK
+- url: https://atomgit.com/Ascend/ascendc-kernelgen-data
+- url: https://atomgit.com/Ascend/AscendGraphAgent
+- url: https://atomgit.com/Ascend/docs
+- url: https://atomgit.com/Ascend/DrivingSDK
+- url: https://atomgit.com/Ascend/EcoDevHub
+- url: https://atomgit.com/Ascend/FlashGen
+- url: https://atomgit.com/Ascend/FSDPTraining
+- url: https://atomgit.com/Ascend/FSDPTurbo
+- url: https://atomgit.com/Ascend/libdevice
+- url: https://atomgit.com/Ascend/MegatronAdaptor
+- url: https://atomgit.com/Ascend/memcache
+- url: https://atomgit.com/Ascend/memfabric_hybrid
+- url: https://atomgit.com/Ascend/mind-cluster
+- url: https://atomgit.com/Ascend/MindIE-Motor
+- url: https://atomgit.com/Ascend/MindIE-SD
+- url: https://atomgit.com/Ascend/mindsdk-referenceapps
+- url: https://atomgit.com/Ascend/MindSpeed-Agent
+- url: https://atomgit.com/Ascend/MindSpeed-Bridge
+- url: https://atomgit.com/Ascend/MindSpeed-LLM
+- url: https://atomgit.com/Ascend/MindSpeed-MM
+- url: https://atomgit.com/Ascend/MindSpeed-Ops
+- url: https://atomgit.com/Ascend/msagent
+- url: https://atomgit.com/Ascend/ATK
+- url: https://atomgit.com/Ascend/msmodeling
+- url: https://atomgit.com/Ascend/msmodelslim
+- url: https://atomgit.com/Ascend/msprof
+- url: https://atomgit.com/Ascend/model-agent
+- url: https://atomgit.com/Ascend/pytest-infra
+- url: https://atomgit.com/Ascend/pytorch-ecosystem
+- url: https://atomgit.com/Ascend/slime-ascend
+- url: https://atomgit.com/Ascend/solution-agent
+- url: https://atomgit.com/Ascend/Speculators-Ascend
+- url: https://atomgit.com/Ascend/torchair
+- url: https://atomgit.com/Ascend/torchao-ascend
+- url: https://atomgit.com/Ascend/TransferQueue
+- url: https://atomgit.com/Ascend/TransformerEngineNPU
 skills: []

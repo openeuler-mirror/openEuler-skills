@@ -1,0 +1,17 @@
+organization: boostkit
+display_name: BoostKit
+git_profile: https://atomgit.com/boostkit
+website: null
+description: 鲲鹏BoostKit提供丰富的基础加速库和应用加速套件；通过软硬协同，算法加速，实现十大主流场景性能倍增
+public_email: null
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/boostkit/brpc
+- url: https://atomgit.com/boostkit/CubeSandbox
+- url: https://atomgit.com/boostkit/daft
+- url: https://atomgit.com/boostkit/lance
+- url: https://atomgit.com/boostkit/mooncake
+- url: https://atomgit.com/boostkit/OmniSkill
+- url: https://atomgit.com/boostkit/skills
+skills: []

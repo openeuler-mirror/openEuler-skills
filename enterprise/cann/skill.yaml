@@ -1,0 +1,49 @@
+organization: cann
+display_name: CANN
+git_profile: https://atomgit.com/cann
+website: https://www.hiascend.com/cann
+description: CANN（Compute Architecture for Neural Networks）是华为针对AI场景推出的异构计算架构，对上支持多种AI框架，对下服务AI处理器与编程，发挥承上启下的关键作用，是提升昇腾AI处理器计算效率的关键平台。
+public_email: null
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/cann/amct
+- url: https://atomgit.com/cann/asc-devkit
+- url: https://atomgit.com/cann/asc-tools
+- url: https://atomgit.com/cann/cann-bench
+- url: https://atomgit.com/cann/cann-learning-hub
+- url: https://atomgit.com/cann/cann-local-lm
+- url: https://atomgit.com/cann/cann-outreach
+- url: https://atomgit.com/cann/cann-recipes-infer
+- url: https://atomgit.com/cann/cann-samples
+- url: https://atomgit.com/cann/cannbot
+- url: https://atomgit.com/cann/cannbot-dsl
+- url: https://atomgit.com/cann/cannbot-knowledge
+- url: https://atomgit.com/cann/cannbot-sentry
+- url: https://atomgit.com/cann/cannbot-skills
+- url: https://atomgit.com/cann/catccos
+- url: https://atomgit.com/cann/catlass
+- url: https://atomgit.com/cann/driver
+- url: https://atomgit.com/cann/elec-ops-inspection
+- url: https://atomgit.com/cann/ge
+- url: https://atomgit.com/cann/graph-autofusion
+- url: https://atomgit.com/cann/hccl
+- url: https://atomgit.com/cann/hcomm
+- url: https://atomgit.com/cann/hixl
+- url: https://atomgit.com/cann/infrastructure
+- url: https://atomgit.com/cann/metadef
+- url: https://atomgit.com/cann/oam-tools
+- url: https://atomgit.com/cann/oil-gas-ops-prospect
+- url: https://atomgit.com/cann/ops-blas
+- url: https://atomgit.com/cann/ops-multimodal-fusion
+- url: https://atomgit.com/cann/ops-sparse
+- url: https://atomgit.com/cann/ops-test-kit
+- url: https://atomgit.com/cann/ops-tilelang
+- url: https://atomgit.com/cann/pto-isa
+- url: https://atomgit.com/cann/pyasc
+- url: https://atomgit.com/cann/pypto
+- url: https://atomgit.com/cann/pypto-gym
+- url: https://atomgit.com/cann/runtime
+- url: https://atomgit.com/cann/shmem
+- url: https://atomgit.com/cann/torchtitan-npu
+skills: []

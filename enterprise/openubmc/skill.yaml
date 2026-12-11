@@ -1,0 +1,16 @@
+organization: openUBMC
+display_name: openUBMC
+git_profile: https://atomgit.com/openUBMC
+website: https://openubmc.cn/
+description: 繁荣固件生态，共筑智能化算力的管理底座
+public_email: community@public.openubmc.cn
+location: null
+author: []
+skill_repos:
+- url: https://atomgit.com/openUBMC/docs
+- url: https://atomgit.com/openUBMC/openubmc-ci
+- url: https://atomgit.com/openUBMC/openubmc_dsl_rulepack
+- url: https://atomgit.com/openUBMC/pre-commit-hooks
+- url: https://atomgit.com/openUBMC/skills-marketplace
+- url: https://atomgit.com/openUBMC/software-center-config
+skills: []
